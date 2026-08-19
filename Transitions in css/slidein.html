@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Slide Box on Click</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            background-color: #f5f5f5;
+        }
+
+        /* Hidden checkbox */
+        #toggle {
+            display: none;
+        }
+
+        /* Button as label */
+        .btn-box label {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.4s, transform 0.4s;
+        }
+
+        .btn-box label:hover {
+            background-color: rgb(228, 130, 10);
+            transform: scale(1.1);
+        }
+
+        /* Movable box */
+        .slide-box {
+            background-color: white;
+            width: 300px;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            transition: transform 0.6s ease;
+        }
+
+        /* Slide the box right when checkbox is checked */
+        #toggle:checked + .btn-box + .slide-box {
+            transform: translateX(200px);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hidden checkbox -->
+<input type="checkbox" id="toggle">
+
+<!-- Button -->
+<div class="btn-box">
+    <label for="toggle">Click Me</label>
+</div>
+
+<!-- Box to slide -->
+<div class="slide-box">
+    <h2>Sliding Box</h2>
+    <p>This box slides from left to right when the button is clicked.</p>
+</div>
+
+</body>
+</html>

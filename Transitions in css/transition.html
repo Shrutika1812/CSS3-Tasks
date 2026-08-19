@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button and Card Transition</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            background-color: #f5f5f5;
+        }
+
+        /* Button Style */
+        .btn-box button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.4s, transform 0.4s;
+            margin-bottom: 30px;
+        }
+
+        .btn-box button:hover {
+            background-color: rgb(228, 130, 10);
+            transform: scale(1.1);
+        }
+
+        /* Card / Text Box */
+        .card {
+            background-color: white;
+            padding: 25px;
+            width: 300px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        /* Move card when hovering over button */
+        .btn-box:hover + .card {
+            transform: translateY(-30px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Optional: move card on hover over itself */
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Button Box -->
+<div class="btn-box">
+    <button>Click Me</button>
+</div>
+
+<!-- Card / Text Box -->
+<div class="card">
+    <h2>Card</h2>
+    <p>This is simple card, with transition effect</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* Basic styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+/* Make the image responsive */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+/* Sections styling */
+div {
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Media Query for small screens */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+
+    div {
+        padding: 15px;
+        font-size: 14px;
+    }
+}

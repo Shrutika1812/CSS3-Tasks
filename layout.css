@@ -1,0 +1,19 @@
+.container{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+ 
+}
+.item{
+  background: lightblue;
+  border : 2px solid blue;
+  padding: 1rem;
+  margin : 0.5rem;
+  flex: 1 1 1px;
+  text-align: center;
+ 
+}
+ 
